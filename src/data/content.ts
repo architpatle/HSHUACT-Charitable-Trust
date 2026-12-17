@@ -10,7 +10,7 @@ export const ORG = {
 
 export const IMAGES = {
   hero: 'https://images.pexels.com/photos/37495850/pexels-photo-37495850.jpeg?auto=compress&cs=tinysrgb&w=1920',
-  intro: 'https://images.pexels.com/photos/7437939/pexels-photo-7437939.jpeg?auto=compress&cs=tinysrgb&w=1200',
+  intro: 'https://images.pexels.com/photos/3231359/pexels-photo-3231359.jpeg',
   purpose: 'https://images.pexels.com/photos/16916622/pexels-photo-16916622.jpeg?auto=compress&cs=tinysrgb&w=1200',
   aboutHero: 'https://images.pexels.com/photos/9429209/pexels-photo-9429209.jpeg?auto=compress&cs=tinysrgb&w=1920',
   contactHero: 'https://images.pexels.com/photos/30318099/pexels-photo-30318099.jpeg?auto=compress&cs=tinysrgb&w=1920',
